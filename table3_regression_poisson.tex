@@ -1,0 +1,43 @@
+\documentclass[12pt]{article}
+\usepackage{booktabs}\usepackage{graphicx}
+\begin{document}
+
+\section*{Poisson Regression Results}
+
+\begin{center}
+\begin{tabular}{lclc}
+\toprule
+\textbf{Dep. Variable:}   & cumulative\_cases\_per\_capita & \textbf{  No. Observations:  } &     1334    \\
+\textbf{Model:}           &              GLM               & \textbf{  Df Residuals:      } &     1328    \\
+\textbf{Model Family:}    &            Poisson             & \textbf{  Df Model:          } &        5    \\
+\textbf{Link Function:}   &              Log               & \textbf{  Scale:             } &    1.0000   \\
+\textbf{Method:}          &              IRLS              & \textbf{  Log-Likelihood:    } &   -72.721   \\
+\textbf{Date:}            &        Fri, 01 May 2026        & \textbf{  Deviance:          } &    9.9837   \\
+\textbf{Time:}            &            00:03:55            & \textbf{  Pearson chi2:      } &     8.38    \\
+\textbf{No. Iterations:}  &               4                & \textbf{  Pseudo R-squ. (CS):} &  0.001466   \\
+\textbf{Covariance Type:} &           nonrobust            & \textbf{                     } &             \\
+\bottomrule
+\end{tabular}
+\begin{tabular}{lcccccc}
+                         & \textbf{coef} & \textbf{std err} & \textbf{z} & \textbf{P$> |$z$|$} & \textbf{[0.025} & \textbf{0.975]}  \\
+\midrule
+\textbf{Intercept}       &      -5.0699  &        1.058     &    -4.792  &         0.000        &       -7.144    &       -2.996     \\
+\textbf{black\_pct}      &       0.2529  &        1.725     &     0.147  &         0.883        &       -3.129    &        3.635     \\
+\textbf{hisp\_pct}       &       1.2176  &        1.665     &     0.731  &         0.465        &       -2.046    &        4.481     \\
+\textbf{density}         &   -2.929e-06  &     4.33e-05     &    -0.068  &         0.946        &    -8.79e-05    &      8.2e-05     \\
+\textbf{poverty}         &       1.0218  &        3.480     &     0.294  &         0.769        &       -5.799    &        7.843     \\
+\textbf{public\_transit} &      -0.0727  &        3.699     &    -0.020  &         0.984        &       -7.322    &        7.176     \\
+\bottomrule
+\end{tabular}
+%\caption{Generalized Linear Model Regression Results}
+\end{center}
+
+\newpage
+\section*{Residuals vs Fitted (Poisson)}
+\begin{center}\includegraphics[width=0.8\textwidth]{residuals_fitted_POISSON.png}\end{center}
+
+\newpage
+\section*{QQ Plot of Poisson Deviance Residuals}
+\begin{center}\includegraphics[width=0.8\textwidth]{qq_plot_POISSON.png}\end{center}
+
+\end{document}

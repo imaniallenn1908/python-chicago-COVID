@@ -1,0 +1,55 @@
+\documentclass[12pt]{article}
+\usepackage{booktabs}\usepackage{graphicx}
+\begin{document}
+
+\section*{Multiple Linear Regression Results}
+
+\begin{center}
+\begin{tabular}{lclc}
+\toprule
+\textbf{Dep. Variable:}    & cumulative\_cases\_per\_capita & \textbf{  R-squared:         } &     0.180   \\
+\textbf{Model:}            &              OLS               & \textbf{  Adj. R-squared:    } &     0.177   \\
+\textbf{Method:}           &         Least Squares          & \textbf{  F-statistic:       } &     58.42   \\
+\textbf{Date:}             &        Fri, 24 Apr 2026        & \textbf{  Prob (F-statistic):} &  4.63e-55   \\
+\textbf{Time:}             &            07:12:53            & \textbf{  Log-Likelihood:    } &    4419.1   \\
+\textbf{No. Observations:} &               1334             & \textbf{  AIC:               } &    -8826.   \\
+\textbf{Df Residuals:}     &               1328             & \textbf{  BIC:               } &    -8795.   \\
+\textbf{Df Model:}         &                  5             & \textbf{                     } &             \\
+\textbf{Covariance Type:}  &           nonrobust            & \textbf{                     } &             \\
+\bottomrule
+\end{tabular}
+\begin{tabular}{lcccccc}
+                         & \textbf{coef} & \textbf{std err} & \textbf{t} & \textbf{P$> |$t$|$} & \textbf{[0.025} & \textbf{0.975]}  \\
+\midrule
+\textbf{Intercept}       &       0.0049  &        0.001     &     5.516  &         0.000        &        0.003    &        0.007     \\
+\textbf{black\_pct}      &       0.0031  &        0.002     &     1.949  &         0.052        &    -2.04e-05    &        0.006     \\
+\textbf{hisp\_pct}       &       0.0158  &        0.002     &     9.582  &         0.000        &        0.013    &        0.019     \\
+\textbf{density}         &   -3.184e-09  &     3.53e-08     &    -0.090  &         0.928        &    -7.25e-08    &     6.61e-08     \\
+\textbf{poverty}         &       0.0105  &        0.003     &     3.257  &         0.001        &        0.004    &        0.017     \\
+\textbf{public\_transit} &      -0.0017  &        0.003     &    -0.573  &         0.566        &       -0.008    &        0.004     \\
+\bottomrule
+\end{tabular}
+\begin{tabular}{lclc}
+\textbf{Omnibus:}       &  7.437 & \textbf{  Durbin-Watson:     } &    0.717  \\
+\textbf{Prob(Omnibus):} &  0.024 & \textbf{  Jarque-Bera (JB):  } &    7.517  \\
+\textbf{Skew:}          &  0.183 & \textbf{  Prob(JB):          } &   0.0233  \\
+\textbf{Kurtosis:}      &  2.963 & \textbf{  Cond. No.          } & 3.03e+05  \\
+\bottomrule
+\end{tabular}
+%\caption{OLS Regression Results}
+\end{center}
+
+Notes: \newline
+ [1] Standard Errors assume that the covariance matrix of the errors is correctly specified. \newline
+ [2] The condition number is large, 3.03e+05. This might indicate that there are \newline
+ strong multicollinearity or other numerical problems.
+
+ewpage
+\section*{Residuals vs Fitted}
+\begin{center}\includegraphics[width=0.8\textwidth]{residuals_fitted.png}\end{center}
+
+ewpage
+\section*{QQ Plot of Residuals}
+\begin{center}\includegraphics[width=0.8\textwidth]{qq_plot.png}\end{center}
+
+\end{document}
